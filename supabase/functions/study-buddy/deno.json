@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "mcp-use/": "https://esm.sh/mcp-use@latest/"
+  }
+}

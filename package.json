@@ -36,6 +36,7 @@
     "zod": "^4.1.12"
   },
   "devDependencies": {
+    "@mcp-use/cli": "^2.3.0",
     "@tailwindcss/vite": "^4.1.17",
     "@types/node": "^20.0.0",
     "@types/react": "^19.2.2",
